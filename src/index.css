@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sand-gold: #e6d2a2;
+    --antique-gold: #c5a869;
+    --silver-grey: #eef0f4;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #05080f;
+    color: #eef0f4;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #05080f;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-pirate {
+  font-family: 'Pirata One', 'Cinzel Decorative', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Vivid full-saturation, sharp-contrast artwork — zero milky fog or washout */
+.vivid-artwork {
+  filter: contrast(1.08) saturate(1.18) brightness(1.01);
+}
+
+/* Crystal-clear dark-tinted glassmorphism window panels for the Home screen & Hub frame */
+.crystal-glass {
+  position: relative;
+  background: linear-gradient(
+    152deg,
+    rgba(6, 12, 24, 0.42) 0%,
+    rgba(4, 9, 18, 0.34) 55%,
+    rgba(8, 15, 28, 0.48) 100%
+  );
+  backdrop-filter: blur(10px) saturate(132%);
+  -webkit-backdrop-filter: blur(10px) saturate(132%);
+  border: 1.5px solid rgba(226, 202, 146, 0.62);
+  box-shadow:
+    0 24px 56px -14px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(255, 250, 236, 0.38),
+    inset 0 -1px 0 rgba(197, 168, 105, 0.28);
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    background 200ms ease,
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.crystal-glass:hover {
+  border-color: rgba(246, 228, 182, 0.92);
+  background: linear-gradient(
+    152deg,
+    rgba(8, 16, 32, 0.54) 0%,
+    rgba(6, 12, 24, 0.44) 55%,
+    rgba(10, 19, 36, 0.58) 100%
+  );
+  box-shadow:
+    0 28px 64px -12px rgba(0, 0, 0, 0.88),
+    0 0 28px rgba(197, 168, 105, 0.28),
+    inset 0 1px 0 rgba(255, 252, 244, 0.52),
+    inset 0 0 24px rgba(214, 194, 150, 0.12);
+}
+
+/* Transparent glass hub outer frame over vivid pirate treasure map */
+.hub-glass-shell {
+  position: relative;
+  background: linear-gradient(
+    150deg,
+    rgba(5, 10, 19, 0.48) 0%,
+    rgba(4, 8, 16, 0.38) 55%,
+    rgba(6, 12, 22, 0.52) 100%
+  );
+  backdrop-filter: blur(8px) saturate(126%);
+  -webkit-backdrop-filter: blur(8px) saturate(126%);
+  border: 1.5px solid rgba(214, 194, 150, 0.52);
+  box-shadow:
+    0 28px 64px -16px rgba(0, 0, 0, 0.82),
+    inset 0 1px 0 rgba(255, 248, 228, 0.26);
+}
+
+/* Frosted Water-Droplet Glass Window for readable data panels & cards (no milky white haze) */
+.water-droplet-glass {
+  position: relative;
+  background:
+    radial-gradient(circle at 8% 16%, rgba(255, 255, 255, 0.28) 0px, rgba(255, 255, 255, 0.06) 1.5px, rgba(3, 6, 12, 0.28) 3.5px, transparent 5px),
+    radial-gradient(circle at 22% 76%, rgba(255, 255, 255, 0.22) 0px, rgba(214, 194, 150, 0.07) 2px, rgba(3, 6, 12, 0.24) 4.5px, transparent 6px),
+    radial-gradient(circle at 46% 12%, rgba(255, 255, 255, 0.24) 0px, rgba(255, 255, 255, 0.05) 1.5px, transparent 4px),
+    radial-gradient(circle at 72% 24%, rgba(255, 255, 255, 0.28) 0px, rgba(255, 255, 255, 0.06) 2px, rgba(3, 6, 12, 0.24) 4.5px, transparent 6px),
+    radial-gradient(circle at 84% 66%, rgba(255, 255, 255, 0.22) 0px, rgba(214, 194, 150, 0.06) 2px, transparent 5px),
+    linear-gradient(
+      148deg,
+      rgba(6, 11, 20, 0.78) 0%,
+      rgba(4, 8, 15, 0.72) 55%,
+      rgba(7, 13, 24, 0.82) 100%
+    );
+  backdrop-filter: blur(14px) saturate(122%);
+  -webkit-backdrop-filter: blur(14px) saturate(122%);
+  border: 1px solid rgba(214, 194, 150, 0.44);
+  box-shadow:
+    0 20px 48px -16px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 250, 236, 0.22),
+    inset 0 -1px 0 rgba(197, 168, 105, 0.18);
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.water-droplet-glass:hover {
+  border-color: rgba(236, 214, 162, 0.72);
+  box-shadow:
+    0 24px 56px -14px rgba(0, 0, 0, 0.88),
+    inset 0 1px 0 rgba(255, 252, 244, 0.3),
+    inset 0 0 20px rgba(197, 168, 105, 0.08);
+}
+
+/* Brushed Antique Gold Primary Action */
+.btn-antique-gold {
+  background: linear-gradient(
+    135deg,
+    #ead8ae 0%,
+    #d6c296 40%,
+    #c5a869 78%,
+    #ae8e4c 100%
+  );
+  color: #0e121a;
+  box-shadow:
+    0 8px 24px -8px rgba(197, 168, 105, 0.55),
+    inset 0 1px 0 rgba(255, 252, 242, 0.78);
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn-antique-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow:
+    0 12px 28px -8px rgba(226, 202, 146, 0.68),
+    inset 0 1px 0 rgba(255, 252, 245, 0.9);
+}
+
+.btn-antique-gold:active {
+  transform: translateY(0) scale(0.99);
+}

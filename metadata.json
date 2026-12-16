@@ -1,0 +1,6 @@
+{
+  "name": "MITROX · JobLibelle",
+  "description": "Ultra-luxury midnight royal-navy and 24K gold career, accommodation, and apprenticeship adventure portal for Germany, Austria, Switzerland, and Dubai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
